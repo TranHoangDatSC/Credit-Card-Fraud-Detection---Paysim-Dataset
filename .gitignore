@@ -1,0 +1,9 @@
+paysim.csv
+processed_data/
+processed_data_unsupervised/
+*.npy
+
+*.docx
+*.pdf
+
+result_threshold/
